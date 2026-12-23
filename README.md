@@ -2,7 +2,6 @@
 
 <div align="center">
 
-**7th Semester Minor Project**
 
 ![Python](https://img.shields.io/badge/Python-3.11-blue?logo=python&logoColor=white)
 ![SDV](https://img.shields.io/badge/SDV-2.2.0-2E8B57)

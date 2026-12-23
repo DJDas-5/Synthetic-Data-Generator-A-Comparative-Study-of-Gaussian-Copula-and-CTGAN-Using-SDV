@@ -83,43 +83,43 @@ The following figures are included in `results/figures/`.
 
 **Numerical feature distributions**
 
-![Numerical feature distributions](results/figures/numerical_distributions.png)
+![Numerical feature distributions](results/figures/numerical_distributions.svg)
 
 **Categorical feature distributions**
 
-![Categorical feature distributions](results/figures/categorical_distributions.png)
+![Categorical feature distributions](results/figures/categorical_distributions.svg)
 
 ### Quality and empirical errors
 
 **SDV quality and diagnostic scores**
 
-![SDV quality and diagnostic scores](results/figures/sdv_quality_diagnostic_scores.png)
+![SDV quality and diagnostic scores](results/figures/sdv_quality_diagnostic_scores.svg)
 
 **Column-shape quality by feature**
 
-![Column-shape quality heatmap](results/figures/column_shape_quality_heatmap.png)
+![Column-shape quality heatmap](results/figures/column_shape_quality_heatmap.svg)
 
 **Empirical distribution and relationship errors**
 
-![Empirical error comparison](results/figures/empirical_error_comparison.png)
+![Empirical error comparison](results/figures/empirical_error_comparison.svg)
 
 ### Correlation and missingness
 
 **Numerical correlation matrices**
 
-![Numerical correlation matrices](results/figures/correlation_matrices.png)
+![Numerical correlation matrices](results/figures/correlation_matrices.svg)
 
 **Absolute correlation-error heatmaps**
 
-![Correlation error heatmaps](results/figures/correlation_error_heatmaps.png)
+![Correlation error heatmaps](results/figures/correlation_error_heatmaps.svg)
 
 **Missing-value rate comparison**
 
-![Missingness comparison](results/figures/missingness_comparison.png)
+![Missingness comparison](results/figures/missingness_comparison.svg)
 
 ### Runtime
 
-![Model runtime comparison](results/figures/runtime_comparison.png)
+![Model runtime comparison](results/figures/runtime_comparison.svg)
 
 ## Repository structure
 

@@ -1,0 +1,57 @@
+Table,Column 1,Column 2,Metric,Score,Real Correlation,Synthetic Correlation,Real Association,Meets Threshold?,Model
+dataset,Age,Branch,ContingencySimilarity,,,,0.08205641170844798,False,Gaussian Copula
+dataset,Age,Attendance_Percent,ContingencySimilarity,,,,0.13754180382638348,False,Gaussian Copula
+dataset,Age,Study_Hours_Per_Day,ContingencySimilarity,,,,0.1389935721501121,False,Gaussian Copula
+dataset,Age,Previous_Semester_Score,ContingencySimilarity,,,,0.13196308746544302,False,Gaussian Copula
+dataset,Age,Internship,ContingencySimilarity,,,,0.08976585059369636,False,Gaussian Copula
+dataset,Age,CGPA,ContingencySimilarity,,,,0.10254293353722117,False,Gaussian Copula
+dataset,Age,Placement_Status,ContingencySimilarity,,,,0.06155790690110128,False,Gaussian Copula
+dataset,Branch,Attendance_Percent,ContingencySimilarity,,,,0.12326385502026596,False,Gaussian Copula
+dataset,Branch,Study_Hours_Per_Day,ContingencySimilarity,,,,0.12198982804626084,False,Gaussian Copula
+dataset,Branch,Previous_Semester_Score,ContingencySimilarity,,,,0.13956235453648494,False,Gaussian Copula
+dataset,Branch,Internship,ContingencySimilarity,,,,0.09676763516826485,False,Gaussian Copula
+dataset,Branch,CGPA,ContingencySimilarity,,,,0.13182655762770903,False,Gaussian Copula
+dataset,Branch,Placement_Status,ContingencySimilarity,,,,0.06385641298265646,False,Gaussian Copula
+dataset,Attendance_Percent,Study_Hours_Per_Day,CorrelationSimilarity,,0.06659802126378751,,,False,Gaussian Copula
+dataset,Attendance_Percent,Previous_Semester_Score,CorrelationSimilarity,,-0.08386357968331964,,,False,Gaussian Copula
+dataset,Attendance_Percent,Internship,ContingencySimilarity,,,,0.14567302899238135,False,Gaussian Copula
+dataset,Attendance_Percent,CGPA,CorrelationSimilarity,,0.2856803920964371,,,False,Gaussian Copula
+dataset,Attendance_Percent,Placement_Status,ContingencySimilarity,,,,0.09810581025658019,False,Gaussian Copula
+dataset,Study_Hours_Per_Day,Previous_Semester_Score,CorrelationSimilarity,,-0.04202470310078697,,,False,Gaussian Copula
+dataset,Study_Hours_Per_Day,Internship,ContingencySimilarity,,,,0.1063927247273372,False,Gaussian Copula
+dataset,Study_Hours_Per_Day,CGPA,CorrelationSimilarity,,0.42458247640237434,,,False,Gaussian Copula
+dataset,Study_Hours_Per_Day,Placement_Status,ContingencySimilarity,,,,0.1708539427775378,False,Gaussian Copula
+dataset,Previous_Semester_Score,Internship,ContingencySimilarity,,,,0.1679677272048234,False,Gaussian Copula
+dataset,Previous_Semester_Score,CGPA,CorrelationSimilarity,,0.4593689878371197,,,False,Gaussian Copula
+dataset,Previous_Semester_Score,Placement_Status,ContingencySimilarity,,,,0.11858253041604741,False,Gaussian Copula
+dataset,Internship,CGPA,ContingencySimilarity,,,,0.09890819199866616,False,Gaussian Copula
+dataset,Internship,Placement_Status,ContingencySimilarity,,,,0.11572906033287461,False,Gaussian Copula
+dataset,CGPA,Placement_Status,ContingencySimilarity,,,,0.20070462588357982,False,Gaussian Copula
+dataset,Age,Branch,ContingencySimilarity,,,,0.08205641170844798,False,CTGAN
+dataset,Age,Attendance_Percent,ContingencySimilarity,,,,0.13754180382638348,False,CTGAN
+dataset,Age,Study_Hours_Per_Day,ContingencySimilarity,,,,0.1389935721501121,False,CTGAN
+dataset,Age,Previous_Semester_Score,ContingencySimilarity,,,,0.13196308746544302,False,CTGAN
+dataset,Age,Internship,ContingencySimilarity,,,,0.08976585059369636,False,CTGAN
+dataset,Age,CGPA,ContingencySimilarity,,,,0.10254293353722117,False,CTGAN
+dataset,Age,Placement_Status,ContingencySimilarity,,,,0.06155790690110128,False,CTGAN
+dataset,Branch,Attendance_Percent,ContingencySimilarity,,,,0.12326385502026596,False,CTGAN
+dataset,Branch,Study_Hours_Per_Day,ContingencySimilarity,,,,0.12198982804626084,False,CTGAN
+dataset,Branch,Previous_Semester_Score,ContingencySimilarity,,,,0.13956235453648494,False,CTGAN
+dataset,Branch,Internship,ContingencySimilarity,,,,0.09676763516826485,False,CTGAN
+dataset,Branch,CGPA,ContingencySimilarity,,,,0.13182655762770903,False,CTGAN
+dataset,Branch,Placement_Status,ContingencySimilarity,,,,0.06385641298265646,False,CTGAN
+dataset,Attendance_Percent,Study_Hours_Per_Day,CorrelationSimilarity,,0.06659802126378751,,,False,CTGAN
+dataset,Attendance_Percent,Previous_Semester_Score,CorrelationSimilarity,,-0.08386357968331964,,,False,CTGAN
+dataset,Attendance_Percent,Internship,ContingencySimilarity,,,,0.14567302899238135,False,CTGAN
+dataset,Attendance_Percent,CGPA,CorrelationSimilarity,,0.2856803920964371,,,False,CTGAN
+dataset,Attendance_Percent,Placement_Status,ContingencySimilarity,,,,0.09810581025658019,False,CTGAN
+dataset,Study_Hours_Per_Day,Previous_Semester_Score,CorrelationSimilarity,,-0.04202470310078697,,,False,CTGAN
+dataset,Study_Hours_Per_Day,Internship,ContingencySimilarity,,,,0.1063927247273372,False,CTGAN
+dataset,Study_Hours_Per_Day,CGPA,CorrelationSimilarity,,0.42458247640237434,,,False,CTGAN
+dataset,Study_Hours_Per_Day,Placement_Status,ContingencySimilarity,,,,0.1708539427775378,False,CTGAN
+dataset,Previous_Semester_Score,Internship,ContingencySimilarity,,,,0.1679677272048234,False,CTGAN
+dataset,Previous_Semester_Score,CGPA,CorrelationSimilarity,,0.4593689878371197,,,False,CTGAN
+dataset,Previous_Semester_Score,Placement_Status,ContingencySimilarity,,,,0.11858253041604741,False,CTGAN
+dataset,Internship,CGPA,ContingencySimilarity,,,,0.09890819199866616,False,CTGAN
+dataset,Internship,Placement_Status,ContingencySimilarity,,,,0.11572906033287461,False,CTGAN
+dataset,CGPA,Placement_Status,ContingencySimilarity,,,,0.20070462588357982,False,CTGAN

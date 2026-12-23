@@ -1,0 +1,3 @@
+Model,SDV Quality Score (%),SDV Diagnostic Score (%),Mean Column Shape Score (%),Mean Pair Trend Score (%),Mean Numeric KS Distance (lower is better),Mean Categorical TV Distance (lower is better),"Mean Missing-Rate Difference (pp, lower is better)",Mean Absolute Correlation Error (lower is better),Training Time (sec),Sampling Time (sec),Generated Rows
+Gaussian Copula,96.33679304909262,100.0,96.33679304909262,,0.04127797788118468,0.019444444444444434,0.125,0.03281027137551064,0.2668542999890633,0.023749499989207834,600
+CTGAN,73.91434752811237,100.0,73.91434752811237,,0.37970377288353535,0.05666666666666665,0.125,0.16729649688782858,7.229076600022381,0.022302199999103323,600

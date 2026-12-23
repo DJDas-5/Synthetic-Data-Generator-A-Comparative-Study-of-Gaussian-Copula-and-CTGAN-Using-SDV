@@ -1,0 +1,6 @@
+sdv==2.2.0
+pandas
+numpy
+matplotlib
+jupyter
+ipykernel

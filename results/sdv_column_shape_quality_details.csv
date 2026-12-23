@@ -1,0 +1,17 @@
+Table,Column,Metric,Score,Model
+dataset,Age,TVComplement,0.9533333333333334,Gaussian Copula
+dataset,Branch,TVComplement,0.97,Gaussian Copula
+dataset,Attendance_Percent,KSComplement,0.9453029103715685,Gaussian Copula
+dataset,Study_Hours_Per_Day,KSComplement,0.9616405335558414,Gaussian Copula
+dataset,Previous_Semester_Score,KSComplement,0.965,Gaussian Copula
+dataset,Internship,TVComplement,0.975,Gaussian Copula
+dataset,CGPA,KSComplement,0.94,Gaussian Copula
+dataset,Placement_Status,TVComplement,0.9966666666666667,Gaussian Copula
+dataset,Age,TVComplement,0.8883333333333333,CTGAN
+dataset,Branch,TVComplement,0.9033333333333333,CTGAN
+dataset,Attendance_Percent,KSComplement,0.6495910337153411,CTGAN
+dataset,Study_Hours_Per_Day,KSComplement,0.5635567685336486,CTGAN
+dataset,Previous_Semester_Score,KSComplement,0.4666666666666667,CTGAN
+dataset,Internship,TVComplement,0.995,CTGAN
+dataset,CGPA,KSComplement,0.515,CTGAN
+dataset,Placement_Status,TVComplement,0.9316666666666666,CTGAN

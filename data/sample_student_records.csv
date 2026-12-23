@@ -1,0 +1,601 @@
+Age,Branch,Attendance_Percent,Study_Hours_Per_Day,Previous_Semester_Score,Internship,CGPA,Placement_Status
+23,MECH,71.6,1.8,76.4,Yes,8.03,Placed
+20,ECE,77.5,1.4,67.6,Yes,7.22,Not Placed
+23,MECH,81.1,3.6,65.9,No,8.06,Placed
+22,EEE,66.9,4.9,53.1,Yes,7.31,Placed
+21,CSE,86.0,3.5,46.3,Yes,8.21,Not Placed
+23,CIVIL,78.7,0.8,66.9,No,6.87,Not Placed
+21,MECH,57.2,3.3,70.7,Yes,7.36,Not Placed
+22,MECH,56.5,3.3,54.6,No,7.16,Not Placed
+19,CSE,77.9,6.0,69.6,No,7.97,Not Placed
+23,ECE,75.6,1.8,70.6,No,7.66,Not Placed
+21,CSE,76.9,3.0,44.1,Yes,7.88,Placed
+22,CIVIL,77.7,5.5,59.0,No,7.87,Not Placed
+20,EEE,80.5,4.0,74.9,Yes,8.39,Not Placed
+23,MECH,88.4,4.2,74.6,No,7.14,Not Placed
+18,ECE,65.8,,56.2,Yes,7.37,Placed
+18,CSE,65.1,3.9,71.9,No,7.69,Not Placed
+21,ECE,66.0,4.4,82.3,Yes,7.85,Not Placed
+22,CSE,81.2,2.5,79.3,Yes,8.49,Placed
+22,MECH,91.7,4.6,68.9,No,8.23,Not Placed
+20,EEE,73.3,1.9,64.4,Yes,7.26,Not Placed
+21,MECH,50.5,3.9,62.4,Yes,7.16,Not Placed
+21,CSE,59.3,3.7,75.6,No,6.91,Placed
+23,CIVIL,68.8,2.8,72.3,No,7.15,Not Placed
+21,CIVIL,71.9,3.5,77.6,Yes,8.43,Placed
+20,MECH,73.5,2.8,71.6,No,6.77,Not Placed
+23,CSE,78.4,2.2,79.8,No,7.55,Placed
+18,ECE,74.6,3.1,71.1,No,7.62,Not Placed
+23,CSE,89.5,2.2,79.4,No,8.86,Placed
+18,CSE,70.6,3.9,80.4,No,8.48,Not Placed
+19,EEE,68.5,2.1,60.3,No,6.96,Not Placed
+22,MECH,83.3,4.4,48.3,No,8.25,Placed
+22,CIVIL,61.1,2.1,88.5,No,7.44,Not Placed
+23,CSE,82.3,2.8,73.1,Yes,8.38,Placed
+22,CSE,79.1,2.8,49.4,Yes,6.65,Placed
+21,ECE,76.4,5.1,61.4,Yes,8.51,Not Placed
+20,CSE,95.5,3.9,79.3,No,8.37,Not Placed
+18,CSE,71.2,3.2,66.6,No,7.2,Placed
+18,ECE,100.0,4.1,63.9,No,8.2,Not Placed
+19,CSE,75.5,1.0,86.8,No,7.87,Not Placed
+18,EEE,64.0,3.4,57.4,No,7.12,Not Placed
+21,ECE,78.8,5.9,60.4,Yes,8.48,Placed
+22,MECH,66.2,3.7,72.5,No,7.55,Placed
+23,EEE,69.7,3.6,74.7,No,8.19,Placed
+20,CSE,82.4,4.2,76.0,Yes,8.5,Not Placed
+23,MECH,84.1,4.6,80.9,No,8.52,Not Placed
+23,MECH,71.2,1.1,72.4,Yes,7.13,Not Placed
+23,ECE,88.9,1.5,75.9,No,7.89,Not Placed
+20,CSE,90.7,3.8,66.9,No,8.38,Not Placed
+19,EEE,93.8,2.6,70.8,Yes,8.97,Placed
+23,CSE,83.8,5.1,71.3,Yes,8.83,Placed
+19,CSE,93.0,3.1,72.6,Yes,8.61,Placed
+20,CSE,57.3,1.2,79.3,Yes,8.66,Placed
+18,MECH,74.5,2.0,76.7,No,7.93,Placed
+22,EEE,68.5,0.5,70.5,Yes,7.32,Not Placed
+21,EEE,79.3,3.2,60.3,Yes,7.96,Placed
+18,MECH,71.7,3.3,70.8,No,7.33,Placed
+19,ECE,76.2,3.0,69.7,No,7.57,Not Placed
+21,ECE,98.7,4.8,72.3,No,8.41,Placed
+21,CSE,76.1,4.9,96.5,No,9.16,Not Placed
+22,CSE,82.6,3.3,63.7,Yes,7.73,Placed
+19,EEE,75.4,0.9,75.1,No,7.5,Not Placed
+23,ECE,78.8,4.2,82.8,Yes,8.91,Placed
+20,ECE,78.1,4.2,71.2,No,8.49,Not Placed
+22,MECH,82.9,3.9,98.1,No,8.72,Placed
+19,EEE,90.8,4.7,65.5,No,8.0,Placed
+18,ECE,96.1,2.1,73.9,No,8.55,Not Placed
+18,ECE,81.4,5.9,60.4,No,8.62,Placed
+20,CSE,84.5,2.3,65.8,Yes,6.96,Placed
+23,CSE,65.3,4.4,73.0,No,7.83,Not Placed
+18,ECE,77.0,1.5,80.2,No,7.79,Placed
+20,CSE,88.3,2.4,73.8,No,8.31,Not Placed
+18,ECE,87.5,5.3,85.1,No,9.28,Not Placed
+23,MECH,80.3,3.2,68.9,Yes,8.0,Placed
+22,CSE,87.8,4.5,66.0,No,8.48,Not Placed
+22,CSE,83.4,3.8,100.0,Yes,8.86,Placed
+22,CSE,,3.4,74.7,Yes,7.95,Not Placed
+21,CSE,81.2,5.1,61.4,Yes,8.01,Placed
+22,EEE,74.1,3.2,61.7,No,7.59,Placed
+18,ECE,81.7,1.4,58.7,Yes,7.22,Not Placed
+23,MECH,45.8,2.5,81.2,Yes,6.56,Not Placed
+22,EEE,82.2,4.2,65.6,Yes,7.86,Not Placed
+22,ECE,40.0,4.0,71.5,No,7.41,Not Placed
+20,MECH,59.0,1.6,69.2,No,7.02,Not Placed
+22,CSE,83.0,2.6,78.8,Yes,7.93,Not Placed
+20,CSE,83.3,2.8,59.8,Yes,7.83,Not Placed
+18,CSE,,3.1,57.1,No,6.79,Not Placed
+23,EEE,70.2,1.8,72.7,Yes,6.75,Not Placed
+19,ECE,93.1,2.7,77.2,No,8.05,Not Placed
+18,CSE,72.7,2.6,74.0,No,8.08,Not Placed
+21,ECE,100.0,4.4,60.3,No,9.04,Not Placed
+19,CSE,78.0,4.5,78.1,Yes,8.69,Placed
+23,EEE,82.5,3.3,61.1,No,7.08,Not Placed
+20,ECE,95.8,3.0,63.7,Yes,7.88,Placed
+18,ECE,79.4,3.7,58.7,No,7.82,Not Placed
+23,CSE,67.0,2.5,85.6,No,7.98,Not Placed
+21,EEE,76.8,2.1,77.6,No,8.03,Not Placed
+19,CSE,77.6,2.4,77.3,No,7.44,Not Placed
+22,CSE,63.0,2.7,85.0,Yes,7.89,Not Placed
+21,CSE,75.2,2.1,100.0,No,8.51,Placed
+18,CIVIL,69.8,3.7,49.5,No,7.68,Not Placed
+22,CIVIL,88.2,4.4,61.1,Yes,7.72,Not Placed
+20,EEE,78.4,1.6,62.6,No,7.17,Not Placed
+22,CSE,74.9,3.5,59.8,No,6.4,Not Placed
+23,CIVIL,76.8,3.2,57.1,No,7.24,Not Placed
+21,MECH,80.5,3.9,66.4,No,7.73,Not Placed
+22,EEE,84.8,3.5,55.4,No,7.22,Not Placed
+19,ECE,67.0,1.8,74.0,No,7.52,Not Placed
+19,CSE,66.5,2.0,70.6,Yes,7.37,Not Placed
+20,CSE,90.2,3.5,75.8,Yes,7.28,Not Placed
+23,CIVIL,73.5,4.7,76.1,Yes,8.36,Not Placed
+21,ECE,62.4,0.8,77.2,No,6.82,Not Placed
+20,CSE,82.9,3.9,65.5,No,8.21,Not Placed
+22,CSE,83.1,4.9,95.5,No,8.39,Placed
+23,ECE,61.2,3.3,72.8,Yes,7.66,Not Placed
+23,CSE,80.5,4.2,47.7,Yes,7.43,Not Placed
+19,MECH,86.1,2.7,58.0,No,7.72,Not Placed
+22,MECH,82.1,3.4,49.1,Yes,7.5,Not Placed
+21,EEE,85.0,1.6,70.2,Yes,7.51,Not Placed
+20,ECE,62.6,0.7,68.5,No,6.3,Not Placed
+20,EEE,81.6,4.6,64.4,Yes,7.43,Not Placed
+18,ECE,74.7,2.3,94.1,Yes,7.94,Placed
+19,EEE,72.7,3.0,76.6,No,7.87,Not Placed
+21,CSE,,1.8,78.7,No,7.67,Not Placed
+23,ECE,94.3,1.8,58.8,Yes,7.85,Not Placed
+23,CSE,97.7,3.3,58.0,No,7.81,Not Placed
+19,ECE,92.5,2.6,70.4,No,7.57,Placed
+22,CSE,76.8,4.0,72.1,No,7.93,Not Placed
+18,CSE,81.9,4.0,47.7,No,7.66,Not Placed
+22,CSE,86.4,3.9,67.8,No,8.25,Not Placed
+20,ECE,79.3,3.8,70.2,No,8.86,Placed
+20,CSE,79.4,5.4,67.4,Yes,8.0,Placed
+22,CIVIL,87.1,2.2,60.2,No,7.53,Not Placed
+20,ECE,77.3,3.4,63.5,Yes,7.93,Not Placed
+22,CSE,70.0,4.9,67.9,Yes,8.02,Not Placed
+21,ECE,73.4,5.0,71.1,Yes,7.98,Placed
+23,CSE,85.0,1.8,77.3,Yes,7.16,Not Placed
+21,CIVIL,78.0,3.1,83.0,Yes,7.94,Not Placed
+19,ECE,81.7,5.1,66.5,No,7.78,Placed
+22,MECH,85.4,4.1,64.5,No,7.28,Not Placed
+20,CSE,73.9,3.7,75.3,Yes,7.67,Not Placed
+21,ECE,86.3,3.2,77.3,No,7.73,Not Placed
+18,ECE,82.2,3.0,64.8,No,8.03,Not Placed
+18,CIVIL,64.4,3.8,79.5,Yes,8.26,Not Placed
+21,ECE,93.9,3.2,81.8,Yes,8.03,Not Placed
+19,ECE,72.5,3.4,85.5,Yes,8.08,Placed
+23,CSE,59.8,3.6,91.3,Yes,7.31,Placed
+23,CSE,66.5,2.7,59.6,Yes,7.06,Placed
+22,ECE,66.8,4.1,70.2,Yes,8.05,Not Placed
+22,ECE,78.6,7.0,70.1,No,9.08,Not Placed
+21,CSE,75.0,1.4,68.8,Yes,7.05,Placed
+18,MECH,,3.9,62.2,Yes,8.22,Placed
+20,CIVIL,84.8,2.6,52.2,Yes,6.72,Not Placed
+20,CSE,81.7,4.2,71.1,No,7.61,Not Placed
+23,ECE,81.5,3.6,60.8,Yes,8.09,Not Placed
+19,CSE,82.5,4.4,71.0,No,8.98,Not Placed
+20,EEE,84.8,4.9,60.5,Yes,8.34,Not Placed
+20,CSE,54.8,3.7,56.8,Yes,7.21,Not Placed
+18,EEE,74.0,4.9,72.8,No,7.23,Not Placed
+18,EEE,54.0,0.7,71.8,Yes,6.01,Not Placed
+20,MECH,78.4,5.4,77.0,Yes,8.58,Placed
+18,CSE,77.9,4.0,96.2,Yes,8.52,Not Placed
+18,CIVIL,89.5,4.8,73.3,No,8.0,Placed
+20,CSE,,2.0,75.8,No,8.01,Not Placed
+19,CSE,80.2,2.5,57.1,No,7.47,Not Placed
+21,ECE,72.5,3.7,54.6,No,7.9,Not Placed
+18,CSE,83.3,3.5,89.0,Yes,8.55,Not Placed
+19,MECH,72.2,3.8,58.9,No,8.17,Not Placed
+20,MECH,78.0,4.8,57.5,Yes,7.9,Not Placed
+23,CSE,88.8,1.4,69.5,No,7.59,Not Placed
+21,CIVIL,71.9,4.7,68.9,No,8.52,Not Placed
+23,CSE,,3.5,59.2,Yes,7.37,Not Placed
+20,ECE,85.5,3.3,66.3,No,9.18,Placed
+20,CSE,67.5,1.7,84.8,Yes,7.88,Not Placed
+20,CIVIL,88.7,4.1,60.3,No,8.18,Not Placed
+23,CSE,85.7,0.6,53.3,Yes,7.24,Not Placed
+23,CSE,79.1,4.3,81.3,No,9.24,Placed
+23,ECE,69.6,1.7,75.9,No,7.88,Not Placed
+22,CIVIL,68.5,3.6,62.6,Yes,6.86,Not Placed
+21,CIVIL,72.1,3.4,51.0,No,7.94,Not Placed
+21,MECH,84.0,4.9,61.1,No,7.96,Not Placed
+23,CIVIL,67.5,3.3,69.3,No,7.72,Not Placed
+19,CIVIL,82.8,2.7,84.0,Yes,7.6,Placed
+20,ECE,64.3,2.9,57.6,No,7.47,Not Placed
+23,CSE,75.8,5.0,69.0,No,7.9,Not Placed
+20,MECH,79.2,4.1,78.1,No,8.33,Not Placed
+19,EEE,100.0,3.0,41.4,Yes,7.38,Not Placed
+21,CSE,62.8,3.2,82.4,Yes,8.77,Not Placed
+19,CSE,94.2,1.6,55.8,No,8.34,Not Placed
+23,MECH,79.6,4.0,74.0,Yes,8.18,Not Placed
+23,CSE,82.5,1.4,73.0,No,7.64,Not Placed
+19,CIVIL,79.3,4.4,83.0,No,8.3,Not Placed
+21,CSE,82.9,3.7,76.6,Yes,8.71,Placed
+23,CSE,76.3,6.4,41.5,Yes,7.66,Not Placed
+22,MECH,94.0,2.2,60.6,No,7.5,Not Placed
+19,CSE,73.0,3.4,71.7,Yes,8.29,Not Placed
+21,CSE,90.5,5.7,67.7,No,8.32,Not Placed
+21,ECE,70.9,4.9,75.7,No,8.24,Not Placed
+21,MECH,77.3,2.7,79.5,No,7.25,Not Placed
+18,CSE,66.2,3.8,77.3,Yes,8.27,Placed
+19,CSE,83.0,3.5,67.4,No,8.82,Placed
+23,MECH,93.9,3.8,47.8,No,8.06,Not Placed
+19,CIVIL,77.1,2.7,64.5,Yes,8.25,Placed
+19,ECE,75.8,3.4,75.0,No,7.61,Placed
+19,CSE,65.7,1.6,56.9,No,7.06,Not Placed
+19,CSE,75.5,3.7,77.6,No,7.68,Not Placed
+18,CSE,60.5,4.0,80.9,No,7.9,Not Placed
+20,CSE,68.0,3.2,71.5,Yes,8.07,Placed
+23,EEE,80.5,1.6,33.2,Yes,6.67,Not Placed
+18,CSE,92.5,4.7,54.7,Yes,7.43,Not Placed
+19,ECE,,3.9,92.6,Yes,8.39,Placed
+18,EEE,71.5,2.6,63.4,No,6.83,Not Placed
+21,ECE,93.8,3.2,46.2,Yes,7.76,Placed
+19,CSE,80.7,1.7,84.8,No,8.88,Not Placed
+22,MECH,76.3,2.3,70.2,Yes,8.24,Placed
+21,EEE,82.8,2.9,83.3,Yes,7.35,Not Placed
+22,EEE,78.7,5.0,73.3,Yes,8.98,Placed
+21,CSE,79.2,2.7,75.5,Yes,8.34,Not Placed
+20,CSE,73.5,4.3,74.4,No,7.43,Not Placed
+23,CIVIL,62.6,2.9,78.4,No,7.58,Not Placed
+20,ECE,61.0,,97.3,No,8.86,Not Placed
+23,CSE,85.2,3.3,81.7,Yes,8.56,Not Placed
+23,ECE,75.0,4.5,51.0,No,7.04,Not Placed
+21,EEE,71.4,2.9,75.4,Yes,8.07,Placed
+22,CIVIL,78.1,1.6,83.7,No,6.89,Not Placed
+19,CSE,86.7,1.8,84.4,No,7.98,Not Placed
+22,CIVIL,80.0,2.9,64.9,Yes,8.2,Not Placed
+22,CSE,70.8,2.0,84.0,Yes,7.82,Not Placed
+23,ECE,91.5,4.0,81.1,Yes,8.33,Not Placed
+19,EEE,95.4,2.9,100.0,Yes,9.26,Not Placed
+22,CSE,83.4,6.3,61.0,No,8.86,Placed
+20,CSE,88.7,1.4,63.9,No,8.1,Not Placed
+19,ECE,91.7,3.7,66.3,No,8.53,Not Placed
+19,CIVIL,90.4,2.1,64.1,Yes,8.19,Not Placed
+21,ECE,84.8,2.9,59.3,No,7.98,Not Placed
+19,CIVIL,84.6,3.7,36.8,Yes,7.37,Not Placed
+18,MECH,83.7,,64.8,No,7.32,Not Placed
+20,ECE,65.9,3.8,74.4,Yes,7.77,Not Placed
+21,MECH,85.7,5.8,64.1,Yes,7.87,Placed
+19,CSE,63.1,3.0,93.2,No,7.69,Not Placed
+23,CSE,69.3,3.8,70.2,Yes,7.71,Not Placed
+22,MECH,92.3,4.7,85.5,No,8.95,Not Placed
+21,MECH,87.2,3.3,73.1,No,8.77,Not Placed
+23,CSE,94.4,2.8,79.9,Yes,8.29,Placed
+20,ECE,75.0,0.8,73.4,No,7.8,Placed
+18,EEE,65.3,4.3,86.4,No,8.76,Placed
+18,MECH,75.4,3.4,70.7,No,7.76,Not Placed
+23,EEE,79.1,2.3,76.0,No,8.09,Placed
+23,ECE,78.9,3.7,74.4,No,7.97,Not Placed
+22,CSE,90.5,2.8,66.5,No,8.5,Not Placed
+18,ECE,74.0,2.9,74.9,No,8.12,Not Placed
+19,EEE,81.9,4.2,96.8,No,8.29,Placed
+18,MECH,67.1,1.9,66.8,Yes,7.37,Not Placed
+18,ECE,83.0,4.8,75.0,Yes,9.16,Placed
+19,CSE,78.0,1.8,85.1,No,7.85,Not Placed
+21,CSE,69.8,2.7,83.7,Yes,8.14,Placed
+18,MECH,75.4,5.8,70.1,Yes,8.63,Placed
+23,MECH,76.0,4.9,41.4,Yes,7.0,Placed
+20,CSE,75.0,3.6,76.2,No,8.28,Not Placed
+19,CSE,97.5,2.4,43.4,Yes,6.73,Placed
+21,ECE,76.9,2.9,87.6,No,7.92,Not Placed
+22,CSE,75.3,3.6,72.0,No,8.43,Not Placed
+19,MECH,54.9,3.5,82.0,No,7.98,Not Placed
+18,CSE,68.2,3.4,59.2,Yes,7.32,Placed
+18,CSE,75.1,3.5,51.4,No,7.6,Placed
+23,CIVIL,70.5,3.2,73.1,No,7.78,Not Placed
+18,CSE,93.2,1.8,69.6,No,7.81,Placed
+21,CSE,76.2,2.9,64.1,No,7.9,Not Placed
+20,CSE,92.2,4.6,71.0,Yes,8.12,Placed
+22,CSE,78.7,1.9,100.0,No,8.34,Not Placed
+18,CSE,78.4,3.3,80.0,Yes,7.99,Placed
+23,CSE,77.0,2.5,82.6,No,7.29,Not Placed
+22,CSE,78.0,3.6,80.1,No,7.79,Placed
+20,CSE,96.9,3.0,87.8,Yes,9.31,Not Placed
+19,ECE,52.5,5.3,67.7,No,7.97,Placed
+23,EEE,56.0,4.1,45.3,Yes,6.45,Not Placed
+19,ECE,72.0,1.9,67.7,No,6.72,Not Placed
+20,CSE,,4.3,79.7,No,8.3,Placed
+20,ECE,85.6,2.6,58.4,Yes,8.27,Placed
+19,MECH,83.2,2.8,67.9,Yes,7.73,Not Placed
+20,MECH,73.8,3.9,61.7,No,8.31,Placed
+18,CSE,89.2,2.9,88.0,Yes,8.6,Placed
+18,CSE,89.3,4.6,79.0,No,8.8,Not Placed
+19,CSE,80.0,2.6,77.8,No,7.35,Not Placed
+18,CSE,88.6,2.8,77.5,No,8.56,Placed
+20,ECE,81.0,2.7,69.6,Yes,7.64,Not Placed
+23,ECE,71.8,2.8,72.4,No,8.11,Placed
+18,CSE,85.7,4.8,55.8,No,7.63,Not Placed
+18,CSE,79.2,4.3,43.8,Yes,7.54,Placed
+18,ECE,78.0,5.6,71.8,Yes,8.58,Not Placed
+21,CSE,94.2,6.2,73.9,Yes,8.84,Not Placed
+19,MECH,51.0,2.3,84.5,Yes,7.71,Placed
+20,CSE,62.4,3.6,88.9,No,8.01,Placed
+18,CIVIL,64.9,2.1,88.8,No,7.56,Not Placed
+19,CSE,74.0,2.6,58.0,No,8.07,Not Placed
+20,MECH,75.2,2.7,65.8,Yes,8.07,Not Placed
+20,CIVIL,61.4,2.2,75.8,Yes,7.15,Not Placed
+21,CIVIL,67.2,2.2,100.0,Yes,8.46,Not Placed
+22,MECH,68.5,3.3,87.8,No,7.83,Not Placed
+20,MECH,100.0,2.0,83.4,No,7.8,Not Placed
+23,EEE,97.8,4.5,65.3,Yes,8.85,Placed
+21,MECH,73.5,2.4,59.4,No,6.57,Not Placed
+19,CSE,74.0,6.9,79.5,Yes,9.25,Placed
+19,ECE,65.4,3.0,56.8,Yes,7.13,Not Placed
+19,ECE,57.0,3.6,67.1,Yes,7.4,Placed
+21,MECH,76.7,1.9,68.6,No,7.71,Placed
+19,ECE,67.0,5.5,89.1,No,8.92,Not Placed
+23,ECE,77.1,,65.7,No,7.72,Not Placed
+20,EEE,60.4,3.9,40.7,Yes,7.28,Placed
+23,CSE,69.6,1.9,76.1,Yes,7.62,Placed
+22,CSE,79.6,3.8,61.6,No,7.23,Not Placed
+20,ECE,,2.2,70.5,Yes,7.64,Not Placed
+19,ECE,82.6,5.3,69.0,No,8.99,Placed
+22,CSE,63.5,4.5,66.7,No,8.55,Placed
+19,CSE,87.4,3.6,79.5,No,8.68,Not Placed
+19,CSE,69.2,0.6,51.6,No,6.13,Not Placed
+23,CSE,85.0,2.3,63.8,No,7.86,Placed
+20,CSE,77.9,4.3,78.2,No,8.69,Not Placed
+18,EEE,62.9,5.0,62.6,No,8.11,Not Placed
+20,CSE,74.5,4.8,50.7,No,8.02,Placed
+20,CIVIL,82.0,1.6,78.0,Yes,7.94,Not Placed
+23,CIVIL,84.7,3.9,83.5,No,8.43,Not Placed
+22,ECE,76.4,4.7,69.5,Yes,7.88,Not Placed
+19,CSE,94.8,1.5,46.5,No,6.35,Not Placed
+18,ECE,89.1,3.5,78.5,No,8.49,Not Placed
+21,MECH,75.2,3.8,50.1,No,7.53,Not Placed
+18,EEE,86.3,3.1,73.7,No,8.34,Not Placed
+19,MECH,99.3,1.3,59.4,No,6.95,Not Placed
+18,ECE,99.6,3.1,56.1,Yes,8.17,Not Placed
+18,EEE,64.5,3.1,64.7,Yes,8.39,Not Placed
+23,CSE,67.8,3.3,67.8,Yes,7.68,Not Placed
+18,EEE,94.3,2.8,62.3,No,7.85,Placed
+18,CSE,66.4,3.0,77.1,No,7.91,Placed
+23,EEE,63.5,3.5,64.6,Yes,8.43,Not Placed
+19,MECH,72.7,4.0,81.8,No,7.78,Not Placed
+22,CSE,82.6,3.1,73.4,Yes,8.1,Placed
+18,EEE,76.9,3.0,61.6,No,7.23,Not Placed
+18,CSE,70.8,3.6,59.6,Yes,7.31,Placed
+18,EEE,70.6,1.2,50.2,Yes,6.77,Not Placed
+22,CSE,70.2,4.1,73.5,No,8.6,Not Placed
+21,CIVIL,68.3,3.5,65.7,No,8.45,Placed
+20,CSE,100.0,3.5,41.5,Yes,7.82,Not Placed
+19,CIVIL,81.3,4.7,63.6,No,7.91,Placed
+18,MECH,87.8,1.2,59.2,No,8.44,Not Placed
+21,ECE,72.6,1.1,88.9,No,7.59,Placed
+19,MECH,76.0,3.8,49.6,No,7.19,Not Placed
+21,MECH,70.2,3.5,52.7,No,6.55,Not Placed
+22,CIVIL,48.8,3.7,83.3,Yes,8.41,Placed
+23,CSE,62.8,2.9,86.3,No,8.37,Placed
+20,ECE,58.1,4.3,61.1,No,8.61,Placed
+18,CSE,53.3,4.6,62.4,Yes,6.91,Not Placed
+19,EEE,64.9,4.1,77.4,Yes,8.66,Not Placed
+23,CSE,92.6,3.2,42.1,Yes,7.45,Not Placed
+21,ECE,77.5,1.0,47.7,No,7.16,Not Placed
+21,ECE,92.2,4.4,66.6,No,7.56,Not Placed
+20,ECE,82.5,5.0,88.6,No,9.45,Placed
+18,ECE,86.6,4.3,64.8,Yes,8.47,Not Placed
+23,MECH,68.1,2.4,71.2,Yes,7.53,Not Placed
+22,MECH,83.8,4.3,83.6,No,8.84,Not Placed
+23,ECE,86.0,4.5,95.3,No,8.58,Not Placed
+23,ECE,71.7,5.4,63.1,No,7.79,Not Placed
+19,CIVIL,84.2,2.4,69.8,No,7.59,Placed
+19,CSE,84.2,3.2,91.9,No,7.69,Placed
+19,CSE,72.0,4.4,51.7,No,7.94,Not Placed
+23,CSE,65.6,3.6,82.3,No,8.56,Not Placed
+21,EEE,65.0,2.2,57.8,No,6.77,Not Placed
+20,ECE,79.0,4.0,71.2,Yes,8.24,Not Placed
+23,MECH,81.6,4.2,67.1,Yes,7.95,Not Placed
+21,EEE,69.3,3.6,58.5,Yes,7.65,Not Placed
+23,CSE,78.3,3.8,58.2,Yes,7.41,Placed
+23,CIVIL,84.3,3.2,73.3,Yes,7.65,Not Placed
+18,MECH,84.8,5.3,81.9,No,9.21,Placed
+20,CSE,95.1,2.4,68.4,Yes,7.93,Not Placed
+22,CSE,92.0,2.8,70.8,No,8.95,Not Placed
+22,CSE,67.0,3.5,76.9,No,7.92,Not Placed
+18,CSE,96.5,4.6,58.3,No,7.78,Not Placed
+19,CSE,72.2,1.7,78.9,No,8.2,Not Placed
+21,CIVIL,89.5,1.9,79.8,Yes,8.31,Not Placed
+22,ECE,78.7,1.1,100.0,No,8.48,Not Placed
+18,ECE,73.5,3.5,65.5,Yes,8.27,Not Placed
+21,EEE,58.1,2.2,64.5,No,6.84,Placed
+19,ECE,76.1,3.0,79.2,Yes,7.96,Placed
+19,CIVIL,60.8,4.3,79.8,Yes,7.96,Not Placed
+21,MECH,88.6,2.7,63.6,No,7.2,Placed
+20,ECE,94.7,3.8,65.2,No,8.05,Not Placed
+21,CSE,69.2,3.1,76.5,No,8.45,Not Placed
+19,CIVIL,81.3,4.3,60.1,No,8.02,Not Placed
+22,EEE,70.0,4.1,65.1,Yes,7.18,Placed
+18,CIVIL,71.1,,71.1,No,6.94,Not Placed
+23,CSE,86.5,3.3,82.0,Yes,9.08,Placed
+18,MECH,77.6,4.8,62.7,Yes,7.97,Not Placed
+22,EEE,97.1,4.0,47.9,Yes,7.53,Not Placed
+20,CSE,72.7,1.8,47.0,Yes,6.76,Placed
+20,ECE,89.0,4.3,54.9,Yes,7.25,Placed
+18,EEE,79.1,2.2,54.2,No,7.9,Placed
+22,CSE,86.8,5.2,68.1,Yes,8.23,Not Placed
+18,ECE,73.1,4.7,55.7,Yes,8.36,Not Placed
+21,MECH,77.5,3.8,61.6,No,7.8,Placed
+22,CSE,76.7,3.7,60.7,Yes,8.35,Placed
+23,ECE,68.8,3.2,64.7,No,7.69,Not Placed
+22,ECE,85.3,4.3,85.9,No,9.01,Placed
+19,CSE,85.2,3.1,77.9,No,8.48,Not Placed
+22,CIVIL,84.5,3.8,70.2,No,8.39,Not Placed
+22,MECH,94.9,4.5,64.5,Yes,8.48,Not Placed
+19,CSE,93.9,2.8,64.8,Yes,7.83,Not Placed
+18,CIVIL,73.9,2.8,73.9,No,8.65,Not Placed
+23,MECH,82.1,2.1,77.0,No,7.45,Not Placed
+18,CSE,71.1,2.2,59.1,No,7.25,Placed
+21,MECH,78.3,1.3,70.4,Yes,7.46,Placed
+19,CSE,71.4,4.4,45.6,No,7.57,Not Placed
+18,CIVIL,95.8,5.7,72.5,Yes,8.59,Placed
+22,EEE,82.0,5.2,79.1,Yes,8.74,Not Placed
+18,EEE,75.6,1.5,66.6,Yes,7.29,Not Placed
+22,CSE,91.1,4.4,91.8,No,8.18,Not Placed
+22,CIVIL,54.1,5.2,59.4,Yes,7.61,Not Placed
+18,CSE,55.8,3.0,72.6,No,6.97,Not Placed
+19,CSE,86.8,3.6,69.6,No,7.32,Not Placed
+22,CSE,78.7,1.1,68.8,No,7.44,Not Placed
+21,MECH,80.8,3.8,68.6,No,8.23,Not Placed
+18,CSE,,2.2,71.3,No,7.65,Not Placed
+23,CIVIL,77.7,3.7,80.2,Yes,8.48,Not Placed
+19,EEE,100.0,,86.5,Yes,7.45,Not Placed
+18,CSE,87.1,4.2,70.0,No,7.62,Placed
+23,CSE,79.9,4.7,79.8,Yes,9.36,Placed
+18,CSE,73.2,2.6,61.6,Yes,6.95,Not Placed
+21,EEE,73.7,2.1,79.2,Yes,8.05,Placed
+23,MECH,54.6,0.9,60.9,Yes,6.4,Not Placed
+21,CSE,80.8,3.2,83.1,Yes,8.27,Placed
+21,MECH,87.3,2.8,96.5,Yes,8.32,Placed
+20,CSE,60.7,1.6,68.5,No,7.42,Not Placed
+18,MECH,70.7,,43.7,Yes,7.32,Placed
+21,CIVIL,65.3,3.0,63.4,No,7.21,Not Placed
+23,MECH,67.4,2.2,84.8,No,7.35,Placed
+18,EEE,78.6,2.8,76.6,Yes,8.07,Not Placed
+23,MECH,,4.8,73.0,No,7.32,Not Placed
+20,CSE,84.8,4.2,82.1,No,8.7,Not Placed
+21,CSE,86.3,3.3,75.8,No,9.37,Placed
+18,CSE,75.2,4.2,84.6,Yes,9.01,Not Placed
+21,ECE,50.7,2.1,81.0,Yes,7.73,Not Placed
+19,MECH,67.0,3.5,88.3,Yes,8.15,Placed
+19,EEE,91.6,,74.3,No,7.44,Not Placed
+22,MECH,47.4,2.9,80.9,No,6.93,Not Placed
+18,CSE,74.2,4.0,66.3,No,8.46,Not Placed
+20,EEE,65.0,2.6,62.8,No,6.95,Not Placed
+21,CSE,86.9,4.1,90.5,No,8.42,Placed
+18,CSE,70.6,4.2,72.6,No,7.93,Not Placed
+19,EEE,82.4,0.5,79.7,Yes,7.11,Not Placed
+20,CIVIL,84.2,4.9,71.5,No,7.84,Placed
+21,EEE,98.2,0.5,63.0,Yes,7.43,Not Placed
+23,CSE,75.8,2.8,70.1,Yes,7.32,Not Placed
+23,EEE,82.1,4.7,87.2,No,8.37,Not Placed
+19,CSE,61.7,3.1,76.7,No,7.36,Not Placed
+18,CIVIL,91.1,1.7,49.5,Yes,7.49,Not Placed
+18,EEE,69.6,2.2,67.4,No,7.32,Placed
+21,CSE,71.8,4.7,91.4,Yes,8.54,Not Placed
+18,CSE,77.8,,67.4,Yes,7.62,Placed
+19,CSE,60.8,4.9,48.4,Yes,7.31,Not Placed
+23,CIVIL,80.5,3.4,92.7,No,8.4,Not Placed
+23,ECE,88.6,2.1,78.2,No,8.22,Not Placed
+23,MECH,81.2,2.8,69.2,Yes,8.11,Placed
+19,EEE,60.5,2.3,65.5,Yes,7.16,Not Placed
+21,ECE,76.6,4.5,83.0,Yes,8.49,Not Placed
+21,CSE,86.2,4.4,63.5,Yes,7.75,Not Placed
+19,CIVIL,57.3,1.4,83.8,No,7.06,Not Placed
+21,CSE,66.2,3.0,76.5,No,8.11,Not Placed
+21,ECE,87.6,2.5,72.9,No,8.14,Not Placed
+20,EEE,81.0,5.1,71.7,Yes,8.57,Placed
+22,EEE,82.5,1.9,67.9,No,7.72,Not Placed
+22,CIVIL,98.5,5.4,82.5,Yes,9.05,Placed
+21,CSE,83.2,3.5,59.6,Yes,8.06,Not Placed
+22,ECE,85.2,2.1,50.5,No,7.68,Placed
+22,ECE,100.0,2.7,77.4,No,8.74,Placed
+21,ECE,75.6,2.5,77.6,No,7.81,Not Placed
+19,CSE,69.2,2.0,75.8,No,8.2,Not Placed
+22,CSE,82.7,3.6,74.9,No,8.26,Placed
+22,CSE,82.8,2.0,66.2,No,7.88,Placed
+23,CSE,72.2,0.9,79.4,Yes,7.61,Not Placed
+18,ECE,66.6,3.0,69.5,Yes,7.72,Not Placed
+20,EEE,100.0,1.3,64.2,Yes,7.37,Placed
+23,EEE,81.6,2.6,66.3,Yes,8.01,Not Placed
+21,ECE,69.9,2.4,94.2,Yes,9.43,Placed
+23,ECE,88.1,2.5,49.2,Yes,7.19,Not Placed
+18,CSE,76.8,5.9,76.0,No,8.61,Placed
+18,ECE,75.2,3.6,49.9,No,7.18,Placed
+22,CSE,84.2,3.8,68.7,No,7.85,Placed
+20,CSE,63.8,1.4,64.8,Yes,7.76,Placed
+21,ECE,81.9,2.7,45.0,No,6.89,Placed
+20,ECE,99.0,3.8,74.7,Yes,8.26,Placed
+20,CSE,83.1,2.3,65.4,Yes,6.92,Not Placed
+23,ECE,73.9,4.6,44.8,Yes,7.12,Not Placed
+18,ECE,72.4,2.1,80.1,Yes,6.99,Not Placed
+22,EEE,73.5,3.2,87.2,Yes,8.48,Not Placed
+23,EEE,75.2,2.8,87.9,No,9.43,Not Placed
+21,EEE,73.8,3.7,74.3,No,7.84,Not Placed
+20,CSE,88.1,2.7,70.6,No,7.2,Not Placed
+18,MECH,58.9,3.2,85.9,Yes,8.31,Placed
+22,ECE,87.5,3.2,90.2,No,8.21,Placed
+20,ECE,73.8,2.6,83.6,No,8.58,Placed
+18,EEE,82.1,4.1,58.7,Yes,7.72,Placed
+20,CSE,65.6,3.8,72.4,No,7.54,Not Placed
+23,ECE,92.6,3.4,75.3,No,8.22,Not Placed
+19,EEE,91.7,3.0,48.3,No,7.86,Placed
+19,CIVIL,88.6,4.5,75.6,Yes,8.36,Not Placed
+22,CIVIL,61.3,3.2,97.3,No,8.02,Not Placed
+19,ECE,87.1,3.1,77.7,Yes,8.11,Not Placed
+23,ECE,82.5,3.6,87.7,Yes,7.9,Not Placed
+23,MECH,60.3,5.5,72.2,Yes,8.29,Placed
+23,CSE,77.7,1.9,69.1,No,6.74,Not Placed
+23,MECH,82.0,4.4,74.6,Yes,8.11,Not Placed
+19,ECE,84.1,,60.2,Yes,7.63,Not Placed
+19,CSE,79.9,3.8,58.4,Yes,7.86,Not Placed
+20,CSE,81.2,5.4,85.2,No,9.04,Not Placed
+20,MECH,94.2,4.1,86.5,No,8.73,Placed
+23,CSE,91.5,3.7,58.1,No,8.44,Placed
+22,CSE,46.5,2.8,81.6,Yes,7.91,Not Placed
+21,CSE,74.5,3.5,69.0,Yes,8.04,Placed
+23,CSE,76.2,3.2,74.1,No,8.34,Not Placed
+21,CSE,58.7,2.6,75.5,Yes,7.85,Not Placed
+20,MECH,79.0,3.2,81.9,No,7.97,Not Placed
+20,CSE,91.7,3.7,71.0,No,7.64,Not Placed
+21,MECH,66.0,2.6,86.9,No,8.12,Not Placed
+18,MECH,81.7,2.5,73.7,No,8.12,Placed
+22,CSE,67.9,1.9,77.5,No,8.06,Placed
+21,CSE,70.6,4.0,60.0,Yes,7.22,Placed
+22,EEE,94.3,4.2,95.9,No,8.6,Not Placed
+21,CSE,72.0,3.8,75.6,Yes,8.23,Not Placed
+22,CSE,83.1,4.7,78.6,No,8.45,Placed
+23,CIVIL,57.4,3.6,50.7,Yes,6.25,Not Placed
+21,CIVIL,98.5,4.0,60.1,Yes,8.32,Placed
+20,MECH,84.6,3.9,84.9,No,7.66,Not Placed
+18,CSE,76.0,3.4,73.4,Yes,7.52,Placed
+22,EEE,84.3,2.9,47.0,Yes,7.93,Not Placed
+23,EEE,62.5,6.2,82.5,No,9.36,Not Placed
+22,ECE,91.0,3.0,63.5,Yes,7.33,Not Placed
+23,EEE,74.4,2.7,86.9,No,7.96,Placed
+23,CSE,75.8,4.0,68.9,Yes,7.99,Not Placed
+22,CSE,72.6,3.8,72.5,Yes,8.76,Not Placed
+21,ECE,71.6,1.8,84.1,Yes,7.57,Not Placed
+18,CSE,85.6,4.8,59.2,No,7.87,Not Placed
+18,CSE,80.8,3.4,58.1,No,8.35,Not Placed
+19,MECH,85.2,2.2,67.6,Yes,7.53,Placed
+20,CIVIL,77.9,4.9,79.9,No,8.81,Not Placed
+22,ECE,83.6,4.3,54.0,No,7.13,Not Placed
+20,MECH,73.4,2.0,50.0,No,6.93,Not Placed
+18,CIVIL,100.0,5.6,79.9,No,8.29,Placed
+19,CSE,60.8,4.3,62.8,No,7.13,Not Placed
+23,ECE,91.9,3.5,65.3,No,8.43,Not Placed
+23,ECE,93.0,5.4,47.7,No,8.04,Not Placed
+20,CSE,68.6,3.7,61.9,No,7.45,Not Placed
+22,MECH,100.0,3.5,69.9,Yes,7.97,Not Placed
+22,ECE,89.0,2.7,81.2,Yes,8.13,Placed
+23,ECE,88.7,4.2,60.7,No,8.17,Placed
+23,CSE,78.3,4.1,89.9,Yes,8.99,Placed
+21,CSE,75.6,3.5,61.8,Yes,6.5,Not Placed
+20,CIVIL,75.7,2.6,61.8,Yes,7.09,Not Placed
+21,CSE,82.3,3.7,88.4,Yes,8.57,Not Placed
+19,CSE,93.4,3.4,72.5,No,8.2,Not Placed
+20,CSE,80.0,1.9,63.4,No,7.62,Placed
+21,ECE,68.0,1.7,68.1,No,7.43,Not Placed
+21,ECE,87.1,4.2,86.2,Yes,8.51,Not Placed
+21,ECE,88.1,0.5,87.6,No,7.65,Not Placed
+20,CSE,85.2,3.7,60.2,Yes,7.75,Placed
+20,CSE,86.2,2.9,69.5,No,8.45,Not Placed
+18,MECH,75.0,5.1,71.1,No,7.91,Not Placed
+21,EEE,67.8,2.9,58.2,No,7.29,Placed
+21,EEE,68.4,4.3,69.3,No,7.99,Not Placed
+23,EEE,60.0,3.0,70.1,No,8.2,Not Placed
+21,MECH,80.6,3.6,83.7,No,8.21,Not Placed
+20,CSE,77.1,4.4,84.5,No,8.9,Not Placed
+18,CSE,73.2,2.9,66.0,No,8.17,Not Placed
+19,ECE,45.5,4.7,67.4,Yes,7.51,Placed
+20,CSE,64.3,2.3,78.0,No,7.52,Placed
+20,MECH,90.3,3.9,63.0,Yes,7.9,Placed
+20,ECE,70.7,4.6,77.1,Yes,8.1,Not Placed
+20,MECH,82.0,4.3,68.9,No,8.53,Placed
+22,MECH,62.7,5.8,58.4,No,7.97,Not Placed
+18,ECE,93.8,2.6,58.5,Yes,7.83,Placed
+19,CIVIL,76.4,1.8,87.4,Yes,7.46,Placed
+18,ECE,81.2,2.3,68.1,Yes,7.24,Not Placed
+19,MECH,100.0,4.3,89.7,No,9.95,Not Placed
+22,CSE,94.7,4.1,63.8,Yes,8.12,Not Placed
+18,ECE,74.6,3.6,73.5,No,7.63,Not Placed
+20,ECE,71.5,2.2,98.7,No,8.87,Not Placed
+18,CSE,,4.4,57.3,No,7.87,Not Placed
+23,ECE,83.6,2.0,47.2,No,7.39,Not Placed
+22,CIVIL,76.8,4.9,85.4,Yes,8.53,Placed
+19,EEE,73.7,6.9,60.1,Yes,8.21,Not Placed
+19,CSE,94.1,3.9,69.8,No,8.23,Not Placed
+18,CSE,76.7,4.2,63.0,Yes,7.26,Not Placed
+20,CSE,100.0,2.9,73.2,Yes,8.23,Not Placed
+22,CSE,79.0,1.3,58.6,Yes,7.31,Not Placed
+21,CIVIL,97.6,2.8,67.8,Yes,8.9,Placed
+23,ECE,81.9,2.2,75.4,No,7.88,Placed
+20,CSE,88.6,1.8,57.9,No,6.38,Not Placed
+19,ECE,70.0,,61.6,No,7.98,Not Placed
+20,CSE,68.6,3.8,65.8,No,8.96,Placed
+19,CSE,83.1,4.0,52.9,No,8.08,Not Placed
+23,EEE,88.9,3.1,64.9,Yes,7.55,Placed
+19,EEE,78.4,3.3,71.4,No,8.19,Placed
+20,CIVIL,63.8,,65.2,No,7.47,Not Placed
+21,EEE,63.0,3.5,66.7,Yes,6.96,Not Placed

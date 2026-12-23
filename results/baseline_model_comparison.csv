@@ -1,0 +1,3 @@
+Model,Quality Score (%),Diagnostic Score (%),Training Time (sec),Sampling Time (sec),Generated Rows
+Gaussian Copula,96.34,100.0,0.27,0.02,600
+CTGAN,73.91,100.0,7.23,0.02,600

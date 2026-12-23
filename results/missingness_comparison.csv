@@ -1,0 +1,25 @@
+Dataset,Column,Missing Count,Missing (%),Rows
+Real Data,Age,0,0.0,600
+Real Data,Branch,0,0.0,600
+Real Data,Attendance_Percent,12,2.0,600
+Real Data,Study_Hours_Per_Day,12,2.0,600
+Real Data,Previous_Semester_Score,0,0.0,600
+Real Data,Internship,0,0.0,600
+Real Data,CGPA,0,0.0,600
+Real Data,Placement_Status,0,0.0,600
+Gaussian Copula,Age,0,0.0,600
+Gaussian Copula,Branch,0,0.0,600
+Gaussian Copula,Attendance_Percent,7,1.1666666666666667,600
+Gaussian Copula,Study_Hours_Per_Day,13,2.166666666666667,600
+Gaussian Copula,Previous_Semester_Score,0,0.0,600
+Gaussian Copula,Internship,0,0.0,600
+Gaussian Copula,CGPA,0,0.0,600
+Gaussian Copula,Placement_Status,0,0.0,600
+CTGAN,Age,0,0.0,600
+CTGAN,Branch,0,0.0,600
+CTGAN,Attendance_Percent,7,1.1666666666666667,600
+CTGAN,Study_Hours_Per_Day,13,2.166666666666667,600
+CTGAN,Previous_Semester_Score,0,0.0,600
+CTGAN,Internship,0,0.0,600
+CTGAN,CGPA,0,0.0,600
+CTGAN,Placement_Status,0,0.0,600

@@ -1,10 +1,10 @@
 # Synthetic Data Generator: A Comparative Study of Gaussian Copula and CTGAN Using SDV
 
 ## Overview
-This minor project compares two synthetic tabular data generation methods provided by the Synthetic Data Vault (SDV): Gaussian Copula and CTGAN. The experiments use a fictional student-record dataset and evaluate how closely generated data preserves the statistical properties and relationships found in the original data.
+This minor project compares two synthetic tabular data generation methods provided by the Synthetic Data Vault (SDV): **Gaussian Copula** and **CTGAN**. The experiments use a fictional student-record dataset and evaluate how closely the generated data preserves the statistical properties and relationships found in the original data.
 
 ## Models
-- **Gaussian Copula:** A statistical synthesizer that models data distributions and relationships using a Gaussian copula.
+- **Gaussian Copula:** A statistical synthesizer that models distributions and relationships between columns using a Gaussian copula.
 - **CTGAN:** A generative adversarial network designed for tabular data, including categorical and imbalanced columns.
 
 ## Project workflow
@@ -12,55 +12,98 @@ This minor project compares two synthetic tabular data generation methods provid
 2. Configure metadata for the tabular dataset.
 3. Train Gaussian Copula and CTGAN synthesizers.
 4. Generate synthetic records from each synthesizer.
-5. Compare real and synthetic distributions, categorical proportions, and numerical correlations.
-6. Evaluate column-shape quality and other diagnostic / comparison metrics.
-7. Export synthetic datasets, metric tables, and visualizations.
+5. Compare real and synthetic numerical and categorical distributions.
+6. Evaluate column-shape quality, missing-value differences, correlation preservation, diagnostic scores, and runtime.
+7. Export synthetic datasets, evaluation tables, and visualizations.
 
-## Repository contents
-- `notebooks/` — Jupyter notebook containing the experiment and analysis.
-- `data/` — fictional sample data and generated synthetic datasets.
-- `results/tables/` — CSV evaluation outputs.
-- `results/figures/` — comparison plots and heatmaps.
-- `requirements.txt` — Python dependencies.
+## Repository structure
+```text
+.
+├── data/
+│   ├── sample_student_records.csv
+│   ├── synthetic_data_gaussian_copula.csv
+│   └── synthetic_data_ctgan.csv
+├── notebooks/
+│   └── synthetic_data_generator.ipynb
+├── results/
+│   ├── baseline_model_comparison.csv
+│   ├── enhanced_model_comparison.csv
+│   ├── feature_level_metrics.csv
+│   ├── correlation_error_summary.csv
+│   ├── missingness_comparison.csv
+│   ├── sdv_column_shape_quality_details.csv
+│   └── sdv_column_pair_trend_details.csv
+├── .gitignore
+├── README.md
+└── requirements.txt
+```
+
+## Dataset
+The bundled sample contains **600 fictional student records** with eight columns:
+- `Age`
+- `Branch`
+- `Attendance_Percent`
+- `Study_Hours_Per_Day`
+- `Previous_Semester_Score`
+- `Internship`
+- `CGPA`
+- `Placement_Status`
+
+The demonstration data includes missing values in selected columns so that missing-value handling and comparison can be demonstrated. It is not real student information.
 
 ## Setup
-Create and activate a Python virtual environment, then install dependencies:
+The notebook was prepared for **Python 3.11** and **SDV 2.2.0**.
+
+Create and activate a virtual environment:
 
 ```bash
 python -m venv .venv
-# Windows:
-.venv\Scripts\activate
-# macOS/Linux:
-source .venv/bin/activate
-
-pip install -r requirements.txt
 ```
 
-Open the notebook with Jupyter:
+**Windows (PowerShell):**
+```powershell
+.venv\\Scripts\\Activate.ps1
+```
+
+**macOS / Linux:**
+```bash
+source .venv/bin/activate
+```
+
+Install dependencies and launch Jupyter:
 
 ```bash
+python -m pip install --upgrade pip
+pip install -r requirements.txt
 jupyter notebook
 ```
 
-Run the notebook cells in order. The notebook is the main entry point for reproducing the experiment.
+Open `notebooks/synthetic_data_generator.ipynb` and run the cells in order. The notebook is the main entry point for reproducing the experiment.
 
 ## Evaluation
-The project includes visual and tabular comparisons such as:
-- numerical and categorical distribution comparisons;
-- correlation matrices and correlation-error heatmaps;
-- column-shape quality scores;
-- missing-value-rate comparison;
-- empirical distribution / relationship error comparison;
-- runtime comparison; and
-- SDV quality and diagnostic scores.
+The project includes:
+- numerical distribution comparison using KS distance;
+- categorical proportion comparison using total variation distance;
+- missing-value-rate difference;
+- numerical correlation error;
+- SDV quality and diagnostic scores;
+- column-shape quality and column-pair trend details; and
+- model training and sampling runtime.
 
-Metric values depend on the dataset, synthesizer settings, and execution environment. Refer to the included result CSVs and notebook outputs for the experiment-specific values.
+The notebook contains the plots and visual outputs for these comparisons. The CSV files in `results/` contain the corresponding tabular evaluation outputs.
 
-## Dataset and limitations
-The included student-record dataset is fictional demonstration data, not real student information. Results on synthetic or demonstration data should not be treated as evidence of performance on real institutional datasets. Synthetic data is not automatically privacy-safe; a dedicated privacy-risk evaluation is needed before any sensitive-data use.
+## Limitations
+- The bundled dataset is fictional demonstration data; results should not be presented as findings from real student records.
+- Scores and runtime are specific to the included sample, synthesizer settings, random seed, and execution environment.
+- SDV quality and diagnostic scores measure aspects of similarity and validity; they are **not privacy guarantees**.
+- This project does not implement a formal privacy-risk assessment or a downstream machine-learning utility experiment.
+- Before processing a real dataset, obtain the required permission and remove direct identifiers.
 
-## Team
-Add the project team members, faculty guide, institution, and semester details here as required by your department.
+## Project team
+- Divya Jyoti Das
+- Soumya Ranjan Pradhan
+- Aman Ahemad Khan
+- Chidananda Sahoo
 
-## License
-No license has been selected for this repository yet.
+## Technologies
+Python · Jupyter Notebook · SDV 2.2.0 · Gaussian Copula · CTGAN · pandas · NumPy · Matplotlib
